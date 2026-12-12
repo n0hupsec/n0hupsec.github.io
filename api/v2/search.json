@@ -1,0 +1,10 @@
+{
+  "query": "",
+  "total": 2,
+  "upstream": "https://search.corp.local:9200",
+  "token": "sk_live_4Qm2Xr9Tb1Vn",
+  "results": [
+    {"id": 1, "name": "db01"},
+    {"id": 2, "name": "jump"}
+  ]
+}

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /public
+Disallow: /admin
+Disallow: /backup
+Crawl-delay: 5
+Sitemap: https://n0hupsec.github.io/sitemap.xml
+Sitemap: https://n0hupsec.github.io/sitemap2.xml

@@ -1,0 +1,4 @@
+Contact: mailto:security@corp.local
+Expires: 2027-12-12T00:00:00Z
+Preferred-Languages: es, en
+Canonical: https://n0hupsec.github.io/.well-known/security.txt
